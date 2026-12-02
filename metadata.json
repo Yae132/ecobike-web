@@ -1,0 +1,6 @@
+{
+  "name": "EcoBike - Hệ thống Cửa hàng & Quản trị Xe đạp",
+  "description": "Nền tảng thương mại điện tử và quản trị vận hành cửa hàng xe đạp, xe đạp điện và phụ kiện EcoBike.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
